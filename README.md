@@ -19,7 +19,7 @@ and
 Have fun making games!
 
 <br>
-<b><a href="https://github.com/Taiyano/letterboxer-love2d/tree/main/examples/1"You can find an example in /examples/</a></b>
+<b><a href="https://github.com/Taiyano/letterboxer-love2d/tree/main/examples/1">You can find an example in /examples/</a></b>
 
 <br>
 I made this without AI (Im saying this because there have been a lot of repos with ai generated code.
